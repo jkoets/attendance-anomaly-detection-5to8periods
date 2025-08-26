@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+tkinter
+pymysql
+psycopg2-binary
+pyodbc
+sqlalchemy
+configparser
